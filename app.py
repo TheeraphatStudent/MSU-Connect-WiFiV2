@@ -1,8 +1,8 @@
 import requests
 import time
 
-username = ""
-password = ""
+username = "66011212103"
+password = "Pw@1369200033321"
 
 
 # The target URL
